@@ -1,5 +1,4 @@
 # practice8
-
 # Experiment 8: 3D Model and Orthographic Views
 
 ## Aim
