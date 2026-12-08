@@ -26,7 +26,7 @@ To draw the given 3D model using the provided dimensions and convert it into ort
 
 ## Output
 
-<img width="1018" height="721" alt="Screenshot 2026-12-08 181810" src="https://github.com/user-attachments/assets/2db3e742-2b6c-488d-9943-af2b2682258e" />
+<img width="1018" height="721" alt="Screenshot 2026-12-08 181810" src="https://github.com/user-attachments/assets/fe99d336-44d2-48d9-85a9-94c4bed0e7a1" />
 
 ## Result
 Thus, the given 3D model was successfully created using Autodesk Fusion 360, and its orthographic views were generated.
